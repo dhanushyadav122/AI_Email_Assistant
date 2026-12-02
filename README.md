@@ -61,10 +61,11 @@ Each result is saved to emails.json so the user can view their history.
 
 What I Learned.
 I learned from this project is how to use LLMs, How it works. I learned flask that use to build web-frameworks and applications,and render i used to deploy my app with render.
-Future Improvements
+
+Future Improvements.
 Store history in a database instead of a JSON file
-Add user login
-Add an option to choose between different LLM models
+Add user login.
+Add an option to choose between different LLM models.
 
 Author
 
