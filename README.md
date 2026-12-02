@@ -58,7 +58,8 @@ The user enters an email or a query, and chooses a tone and language.
 The Flask backend sends the request to the LLM API through OpenRouter.
 The response is shown on the page as a draft, summary or suggested reply.
 Each result is saved to emails.json so the user can view their history.
-What I Learned
+
+What I Learned.
 I learned from this project is how to use LLMs, How it works. I learned flask that use to build web-frameworks and applications,and render i used to deploy my app with render.
 Future Improvements
 Store history in a database instead of a JSON file
@@ -66,7 +67,6 @@ Add user login
 Add an option to choose between different LLM models
 
 Author
-Dhanush Yadav GitHub: dhanushyadav122 LinkedIn: dhanush-yadav
 
 
 
